@@ -1,0 +1,5 @@
+{
+  "name": "EngineMonitor Pro",
+  "description": "A comprehensive dashboard for monitoring vessel engine parameters, fuel consumption, and route tracking.",
+  "requestFramePermissions": []
+}
